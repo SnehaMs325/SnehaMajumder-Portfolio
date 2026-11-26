@@ -87,7 +87,7 @@ export const Contact: React.FC = () => {
   return (
     <section
       id="contact"
-      className="section-padding-tight relative overflow-hidden bg-background text-foreground"
+      className="section-padding-tight relative overflow-hidden bg-transparent text-foreground"
     >
       <div className="relative z-10 mx-auto w-full max-w-[1600px] px-4 md:px-8 lg:px-12">
         <motion.div

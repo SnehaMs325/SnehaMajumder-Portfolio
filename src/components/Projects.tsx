@@ -10,7 +10,7 @@ export const Projects: React.FC = () => {
   return (
     <section
       id="projects"
-      className="section-padding relative z-10 bg-background text-foreground"
+      className="section-padding relative z-10 bg-transparent text-foreground"
     >
       <div className="w-full max-w-[1600px] mx-auto px-4 md:px-8 lg:px-12">
         {/* Section heading */}

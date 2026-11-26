@@ -173,7 +173,7 @@ export const Experience = () => {
     <section
       id="experience"
       ref={sectionRef}
-      className="section-padding relative z-10 overflow-hidden bg-background text-foreground"
+      className="section-padding relative z-10 overflow-hidden bg-transparent text-foreground"
       aria-label="My journey"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6">

@@ -33,7 +33,7 @@ export const About: React.FC = () => {
   return (
     <section
       id="about"
-      className="section-padding relative overflow-hidden bg-background text-foreground"
+      className="section-padding relative overflow-hidden bg-transparent text-foreground"
     >
       {/* Wider desktop container, mobile unchanged */}
       <div className="w-full max-w-[1600px] mx-auto px-4 md:px-8 lg:px-12 relative z-10">
