@@ -118,13 +118,6 @@
     overflow-x: hidden;
   }
 
-  /* Only hide native cursor on desktop/hover devices */
-  @media (hover: hover) and (pointer: fine) {
-    body {
-      cursor: none;
-    }
-  }
-
   h1,
   h2,
   h3,
@@ -304,7 +297,7 @@
   bottom: 0;
   left: 50%;
   transform: translateX(-50%);
-  height: 125%;
+  height: 115%;
   width: auto;
   max-width: none;
   object-fit: contain;
@@ -364,7 +357,7 @@
   }
 
   .hero-portrait {
-    height: 105%;
+    height: 100%;
     max-width: none;
   }
 
@@ -473,3 +466,4 @@
     opacity: 0.75;
   }
 }
+
