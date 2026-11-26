@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Caveat:wght@400;500;600;700&display=swap');
 
 @tailwind base;
@@ -380,6 +379,7 @@
 }
 
 /* Accessibility: Reduced motion */
+
 @media (prefers-reduced-motion: reduce) {
   .hero-marquee-track {
     animation: none;
@@ -389,6 +389,7 @@
 /* ===== ABOUT SECTION TYPOGRAPHY ===== */
 
 /* Introduction paragraph — Caveat */
+
 .about-editorial-text {
   font-family: 'Caveat', cursive;
   font-size: clamp(25px, 2.2vw, 31px);
@@ -398,6 +399,7 @@
 }
 
 /* Stats boxes — Bricolage Grotesque */
+
 .about-stats-font {
   font-family: 'Bricolage Grotesque', sans-serif;
 }
@@ -420,4 +422,54 @@
   text-shadow:
     0 0 12px rgba(229, 50, 41, 0.28),
     0 0 28px rgba(229, 50, 41, 0.13);
+}
+
+/* =========================================
+   KOLKATA IN PIXELS
+   Animated cityscape background
+   Enhanced visibility for both themes
+========================================= */
+
+.pixel-city-background {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 250px;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  opacity: 0.85;
+}
+
+.pixel-city-background canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Allow the cityscape to show through the Hero */
+
+.editorial-hero,
+.dark .editorial-hero {
+  background: transparent;
+}
+
+/* Dark theme — enhanced pixel visibility */
+
+.dark .pixel-city-background {
+  opacity: 0.85;
+}
+
+/* Mobile cityscape */
+
+@media (max-width: 768px) {
+  .pixel-city-background {
+    height: 190px;
+    opacity: 0.75;
+  }
+
+  .dark .pixel-city-background {
+    opacity: 0.75;
+  }
 }
