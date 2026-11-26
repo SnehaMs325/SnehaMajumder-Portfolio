@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
 import { portfolioData } from "@/data/portfolioData";
-import { CustomCursor } from "@/components/CustomCursor";
 import { Hero } from "@/components/Hero";
 import { About } from "@/components/About";
 import { Skills } from "@/components/Skills";
@@ -36,7 +35,6 @@ const Index = () => {
       )}
 
       {/* Custom Cursor Overlay */}
-      <CustomCursor />
       <ThemeToggle />
 
       {/* Existing portfolio sections */}
